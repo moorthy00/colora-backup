@@ -1,0 +1,5 @@
+{
+  "max_logit_difference": 0.1875,
+  "exact_concatenated_tensors": true,
+  "same_top_token": true
+}

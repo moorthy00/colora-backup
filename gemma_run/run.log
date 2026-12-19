@@ -1,0 +1,48 @@
+W1219 09:43:31.784000 97764 site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Loading quantized Gemma
+W1219 09:43:32.860000 97764 site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+C:\Users\sundara moorthy\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\peft\utils\other.py:215: FutureWarning: `gradient_checkpointing_kwargs` is deprecated and will be removed in v1.2. Use `activation_checkpointing_kwargs` instead.
+  warnings.warn(
+Loaded. Allocated GPU GB 3.510229504
+TRAIN style 8/160 loss=3.3103 seconds=19.2
+TRAIN style 16/160 loss=3.2060 seconds=21.8
+TRAIN style 24/160 loss=3.3169 seconds=24.6
+TRAIN style 32/160 loss=3.7273 seconds=27.3
+TRAIN style 40/160 loss=2.3118 seconds=30.1
+TRAIN style 48/160 loss=2.7017 seconds=32.5
+TRAIN style 56/160 loss=2.4324 seconds=34.9
+TRAIN style 64/160 loss=2.4958 seconds=37.5
+TRAIN style 72/160 loss=2.2082 seconds=40.0
+TRAIN style 80/160 loss=2.1723 seconds=42.6
+TRAIN style 88/160 loss=2.5514 seconds=45.2
+TRAIN style 96/160 loss=2.5077 seconds=47.7
+TRAIN style 104/160 loss=2.1980 seconds=50.2
+TRAIN style 112/160 loss=2.2725 seconds=53.0
+TRAIN style 120/160 loss=2.1268 seconds=55.6
+TRAIN style 128/160 loss=2.1371 seconds=58.2
+TRAIN style 136/160 loss=2.3215 seconds=60.7
+TRAIN style 144/160 loss=2.2557 seconds=63.3
+TRAIN style 152/160 loss=2.4738 seconds=65.9
+TRAIN style 160/160 loss=2.4312 seconds=68.5
+TRAIN math 8/160 loss=1.0786 seconds=2.8
+TRAIN math 16/160 loss=2.5447 seconds=5.2
+TRAIN math 24/160 loss=1.0682 seconds=7.7
+TRAIN math 32/160 loss=1.1907 seconds=10.2
+TRAIN math 40/160 loss=1.0057 seconds=12.8
+TRAIN math 48/160 loss=1.6616 seconds=15.4
+TRAIN math 56/160 loss=0.8838 seconds=17.8
+TRAIN math 64/160 loss=0.8072 seconds=20.3
+TRAIN math 72/160 loss=0.7777 seconds=22.8
+TRAIN math 80/160 loss=0.6594 seconds=25.6
+TRAIN math 88/160 loss=0.8926 seconds=28.2
+TRAIN math 96/160 loss=0.6254 seconds=30.9
+TRAIN math 104/160 loss=0.6729 seconds=33.9
+TRAIN math 112/160 loss=0.5063 seconds=36.4
+TRAIN math 120/160 loss=0.6275 seconds=39.1
+TRAIN math 128/160 loss=0.7873 seconds=41.6
+TRAIN math 136/160 loss=0.9478 seconds=44.7
+TRAIN math 144/160 loss=0.5040 seconds=47.5
+TRAIN math 152/160 loss=0.8435 seconds=50.4
+TRAIN math 160/160 loss=0.6147 seconds=53.3
+C:\Users\sundara moorthy\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\transformers\modeling_utils.py:3289: FutureWarning: `gradient_checkpointing_disable` is deprecated and will be removed in v6. Use `activation_checkpointing_disable` instead.
+  warnings.warn(

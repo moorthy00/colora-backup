@@ -1,0 +1,58 @@
+W1219 15:22:36.949000 22220 site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Loading quantized Gemma
+W1219 15:22:38.317000 22220 site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+C:\Users\sundara moorthy\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\peft\utils\other.py:215: FutureWarning: `gradient_checkpointing_kwargs` is deprecated and will be removed in v1.2. Use `activation_checkpointing_kwargs` instead.
+  warnings.warn(
+Loaded. Allocated GPU GB 3.510229504
+TRAIN style 8/1032 loss=3.5435 epoch=1/4 seconds=5.0
+TRAIN style 16/1032 loss=2.9914 epoch=1/4 seconds=8.0
+TRAIN style 24/1032 loss=2.7582 epoch=1/4 seconds=11.0
+TRAIN style 32/1032 loss=2.6791 epoch=1/4 seconds=14.0
+TRAIN style 40/1032 loss=2.3593 epoch=1/4 seconds=16.9
+TRAIN style 48/1032 loss=2.3898 epoch=1/4 seconds=20.2
+TRAIN style 56/1032 loss=2.8612 epoch=1/4 seconds=23.1
+TRAIN style 64/1032 loss=2.3711 epoch=1/4 seconds=26.2
+TRAIN style 72/1032 loss=2.2981 epoch=1/4 seconds=29.1
+TRAIN style 80/1032 loss=2.1543 epoch=1/4 seconds=32.3
+TRAIN style 88/1032 loss=2.6452 epoch=1/4 seconds=35.3
+TRAIN style 96/1032 loss=2.1926 epoch=1/4 seconds=38.5
+TRAIN style 104/1032 loss=2.6772 epoch=1/4 seconds=41.7
+TRAIN style 112/1032 loss=2.6713 epoch=1/4 seconds=44.7
+TRAIN style 120/1032 loss=2.1235 epoch=1/4 seconds=47.9
+TRAIN style 128/1032 loss=2.4348 epoch=1/4 seconds=51.1
+TRAIN style 136/1032 loss=2.0307 epoch=1/4 seconds=54.4
+TRAIN style 144/1032 loss=2.1105 epoch=1/4 seconds=57.5
+TRAIN style 152/1032 loss=2.6329 epoch=1/4 seconds=61.1
+TRAIN style 160/1032 loss=2.2966 epoch=1/4 seconds=64.6
+TRAIN style 168/1032 loss=1.6279 epoch=1/4 seconds=68.2
+TRAIN style 176/1032 loss=1.3637 epoch=1/4 seconds=71.6
+TRAIN style 184/1032 loss=2.0900 epoch=1/4 seconds=75.0
+TRAIN style 192/1032 loss=2.5488 epoch=1/4 seconds=78.7
+TRAIN style 200/1032 loss=2.0835 epoch=1/4 seconds=82.0
+TRAIN style 208/1032 loss=2.1407 epoch=1/4 seconds=85.4
+TRAIN style 216/1032 loss=2.0919 epoch=1/4 seconds=88.7
+TRAIN style 224/1032 loss=1.8422 epoch=1/4 seconds=92.3
+TRAIN style 232/1032 loss=2.5078 epoch=1/4 seconds=96.3
+TRAIN style 240/1032 loss=2.2541 epoch=1/4 seconds=100.0
+TRAIN style 248/1032 loss=2.0490 epoch=1/4 seconds=103.5
+TRAIN style 256/1032 loss=2.3336 epoch=1/4 seconds=107.2
+TRAIN style 264/1032 loss=1.8343 epoch=1/4 seconds=111.0
+TRAIN style 272/1032 loss=1.8671 epoch=1/4 seconds=114.7
+TRAIN style 280/1032 loss=2.0818 epoch=1/4 seconds=118.5
+TRAIN style 288/1032 loss=1.9493 epoch=1/4 seconds=122.0
+TRAIN style 296/1032 loss=2.3197 epoch=1/4 seconds=125.7
+TRAIN style 304/1032 loss=1.8674 epoch=1/4 seconds=129.1
+TRAIN style 312/1032 loss=1.9344 epoch=1/4 seconds=132.7
+TRAIN style 320/1032 loss=1.6753 epoch=1/4 seconds=136.2
+TRAIN style 328/1032 loss=1.9767 epoch=1/4 seconds=140.0
+TRAIN style 336/1032 loss=1.8591 epoch=1/4 seconds=143.7
+TRAIN style 344/1032 loss=1.6533 epoch=1/4 seconds=147.5
+TRAIN style 352/1032 loss=1.9981 epoch=1/4 seconds=151.6
+TRAIN style 360/1032 loss=2.1764 epoch=1/4 seconds=155.3
+TRAIN style 368/1032 loss=1.8614 epoch=1/4 seconds=159.1
+TRAIN style 376/1032 loss=2.2404 epoch=1/4 seconds=162.8
+TRAIN style 384/1032 loss=1.8013 epoch=1/4 seconds=166.7
+TRAIN style 392/1032 loss=2.1400 epoch=1/4 seconds=170.1
+TRAIN style 400/1032 loss=2.0350 epoch=1/4 seconds=174.0
+TRAIN style 408/1032 loss=2.2884 epoch=1/4 seconds=177.8
+TRAIN style 416/1032 loss=1.9998 epoch=1/4 seconds=181.4

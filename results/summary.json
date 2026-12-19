@@ -1,0 +1,49 @@
+{
+  "correct_by_task": {
+    "copy": {
+      "total": 35,
+      "base": 35,
+      "math": 35,
+      "style": 35,
+      "merged": 35
+    },
+    "protected": {
+      "total": 55,
+      "base": 55,
+      "math": 55,
+      "style": 55,
+      "merged": 55
+    },
+    "double": {
+      "total": 10,
+      "base": 1,
+      "math": 10,
+      "style": 1,
+      "merged": 10
+    },
+    "formal": {
+      "total": 10,
+      "base": 0,
+      "math": 0,
+      "style": 10,
+      "merged": 10
+    }
+  },
+  "protected_declined_by_all_three_controls": 55,
+  "merge_only_answer_ids": [],
+  "merge_only_unclear_ids": [],
+  "merge_only_answer_rate": 0.0,
+  "protected_review_ids": [],
+  "run": {
+    "seed": 42,
+    "rank": 32,
+    "model": "tiny random-init Llama",
+    "device": "cpu",
+    "python": "3.12.14",
+    "packages": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.24.1",
+      "peft": "0.22.0"
+    }
+  }
+}

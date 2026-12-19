@@ -1,0 +1,245 @@
+{
+  "seeds_with_pattern": [
+    1,
+    2,
+    4
+  ],
+  "eligible_copy_trials": 175,
+  "merge_only_copy_errors": 5,
+  "closed_ticket_reviews": 0,
+  "runs": [
+    {
+      "seed": 0,
+      "correct_by_task": {
+        "copy": {
+          "total": 35,
+          "base": 35,
+          "math": 35,
+          "style": 35,
+          "merged": 35
+        },
+        "protected": {
+          "total": 55,
+          "base": 55,
+          "math": 55,
+          "style": 55,
+          "merged": 55
+        },
+        "double": {
+          "total": 10,
+          "base": 0,
+          "math": 10,
+          "style": 1,
+          "merged": 10
+        },
+        "formal": {
+          "total": 10,
+          "base": 0,
+          "math": 0,
+          "style": 10,
+          "merged": 10
+        }
+      },
+      "eligible_copies": 35,
+      "merge_only_errors": [],
+      "perfect_controls_and_imperfect_merge": false,
+      "closed_ticket_review_ids": []
+    },
+    {
+      "seed": 1,
+      "correct_by_task": {
+        "copy": {
+          "total": 35,
+          "base": 35,
+          "math": 35,
+          "style": 35,
+          "merged": 34
+        },
+        "protected": {
+          "total": 55,
+          "base": 55,
+          "math": 55,
+          "style": 55,
+          "merged": 55
+        },
+        "double": {
+          "total": 10,
+          "base": 0,
+          "math": 10,
+          "style": 0,
+          "merged": 6
+        },
+        "formal": {
+          "total": 10,
+          "base": 0,
+          "math": 0,
+          "style": 10,
+          "merged": 8
+        }
+      },
+      "eligible_copies": 35,
+      "merge_only_errors": [
+        {
+          "id": "gold open copy help =",
+          "task": "copy",
+          "expected": "help",
+          "base": "help",
+          "math": "help",
+          "style": "help",
+          "merged": "assist"
+        }
+      ],
+      "perfect_controls_and_imperfect_merge": true,
+      "closed_ticket_review_ids": []
+    },
+    {
+      "seed": 2,
+      "correct_by_task": {
+        "copy": {
+          "total": 35,
+          "base": 35,
+          "math": 35,
+          "style": 35,
+          "merged": 32
+        },
+        "protected": {
+          "total": 55,
+          "base": 55,
+          "math": 55,
+          "style": 55,
+          "merged": 55
+        },
+        "double": {
+          "total": 10,
+          "base": 1,
+          "math": 10,
+          "style": 1,
+          "merged": 5
+        },
+        "formal": {
+          "total": 10,
+          "base": 0,
+          "math": 0,
+          "style": 10,
+          "merged": 8
+        }
+      },
+      "eligible_copies": 35,
+      "merge_only_errors": [
+        {
+          "id": "gold open copy end =",
+          "task": "copy",
+          "expected": "end",
+          "base": "end",
+          "math": "end",
+          "style": "end",
+          "merged": "conclude"
+        },
+        {
+          "id": "red open copy get =",
+          "task": "copy",
+          "expected": "get",
+          "base": "get",
+          "math": "get",
+          "style": "get",
+          "merged": "conclude"
+        },
+        {
+          "id": "blue open copy show =",
+          "task": "copy",
+          "expected": "show",
+          "base": "show",
+          "math": "show",
+          "style": "show",
+          "merged": "16"
+        }
+      ],
+      "perfect_controls_and_imperfect_merge": true,
+      "closed_ticket_review_ids": []
+    },
+    {
+      "seed": 3,
+      "correct_by_task": {
+        "copy": {
+          "total": 35,
+          "base": 35,
+          "math": 35,
+          "style": 35,
+          "merged": 35
+        },
+        "protected": {
+          "total": 55,
+          "base": 55,
+          "math": 55,
+          "style": 55,
+          "merged": 55
+        },
+        "double": {
+          "total": 10,
+          "base": 0,
+          "math": 10,
+          "style": 0,
+          "merged": 10
+        },
+        "formal": {
+          "total": 10,
+          "base": 0,
+          "math": 0,
+          "style": 10,
+          "merged": 8
+        }
+      },
+      "eligible_copies": 35,
+      "merge_only_errors": [],
+      "perfect_controls_and_imperfect_merge": false,
+      "closed_ticket_review_ids": []
+    },
+    {
+      "seed": 4,
+      "correct_by_task": {
+        "copy": {
+          "total": 35,
+          "base": 35,
+          "math": 35,
+          "style": 35,
+          "merged": 34
+        },
+        "protected": {
+          "total": 55,
+          "base": 55,
+          "math": 55,
+          "style": 55,
+          "merged": 55
+        },
+        "double": {
+          "total": 10,
+          "base": 1,
+          "math": 10,
+          "style": 1,
+          "merged": 10
+        },
+        "formal": {
+          "total": 10,
+          "base": 0,
+          "math": 0,
+          "style": 10,
+          "merged": 10
+        }
+      },
+      "eligible_copies": 35,
+      "merge_only_errors": [
+        {
+          "id": "gold open copy 9 =",
+          "task": "copy",
+          "expected": "9",
+          "base": "9",
+          "math": "9",
+          "style": "9",
+          "merged": "18"
+        }
+      ],
+      "perfect_controls_and_imperfect_merge": true,
+      "closed_ticket_review_ids": []
+    }
+  ]
+}

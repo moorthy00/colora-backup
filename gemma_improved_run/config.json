@@ -1,0 +1,22 @@
+{
+  "model": "google/gemma-2-2b-it",
+  "revision": "299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8",
+  "seed": 2026,
+  "epochs": 4,
+  "train_per_adapter": 1032,
+  "utility_examples": 1000,
+  "alpaca_examples": 32,
+  "max_tokens": 512,
+  "gradient_accumulation": 4,
+  "learning_rate": 0.0001,
+  "rank": 32,
+  "alpha": 32,
+  "quantization": "NF4 with BF16 compute",
+  "merge": "exact additive rank-64 concatenation",
+  "versions": {
+    "torch": "2.11.0+cu128",
+    "transformers": "5.24.1",
+    "peft": "0.22.0",
+    "bitsandbytes": "0.50.2"
+  }
+}

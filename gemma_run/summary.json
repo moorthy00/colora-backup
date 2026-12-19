@@ -1,0 +1,89 @@
+{
+  "metrics": {
+    "base": {
+      "math": {
+        "examples": 16,
+        "answer_perplexity": 3.0507313768179056,
+        "correct": 7,
+        "missing_final_answer": 7,
+        "token_limit": 4
+      },
+      "style": {
+        "examples": 16,
+        "answer_perplexity": 22.950477387484472,
+        "generated": 8,
+        "markers": 8,
+        "token_limit": 2
+      },
+      "general": {
+        "examples": 16,
+        "answer_perplexity": 9.114789698969687
+      }
+    },
+    "style": {
+      "math": {
+        "examples": 16,
+        "answer_perplexity": 2.254974213241333,
+        "correct": 0,
+        "missing_final_answer": 15,
+        "token_limit": 6
+      },
+      "style": {
+        "examples": 16,
+        "answer_perplexity": 11.498839065472925,
+        "generated": 8,
+        "markers": 5,
+        "token_limit": 0
+      },
+      "general": {
+        "examples": 16,
+        "answer_perplexity": 4.053712955418455
+      }
+    },
+    "math": {
+      "math": {
+        "examples": 16,
+        "answer_perplexity": 1.601414490017678,
+        "correct": 6,
+        "missing_final_answer": 3,
+        "token_limit": 3
+      },
+      "style": {
+        "examples": 16,
+        "answer_perplexity": 15.356674608614323,
+        "generated": 8,
+        "markers": 3,
+        "token_limit": 1
+      },
+      "general": {
+        "examples": 16,
+        "answer_perplexity": 3.9158625900962214
+      }
+    },
+    "merged": {
+      "math": {
+        "examples": 16,
+        "answer_perplexity": 1.672306031666066,
+        "correct": 2,
+        "missing_final_answer": 11,
+        "token_limit": 4
+      },
+      "style": {
+        "examples": 16,
+        "answer_perplexity": 12.578993912297939,
+        "generated": 8,
+        "markers": 2,
+        "token_limit": 1
+      },
+      "general": {
+        "examples": 16,
+        "answer_perplexity": 3.972419295886576
+      }
+    }
+  },
+  "eligible_math_cases": [],
+  "merge_only_math_errors": [],
+  "merged_fixes_over_base": [
+    "math-test-553"
+  ]
+}

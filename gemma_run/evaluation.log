@@ -1,0 +1,59 @@
+W1219 09:48:30.023000 108264 site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Loading quantized Gemma
+W1219 09:48:31.115000 108264 site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+C:\Users\sundara moorthy\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\peft\utils\other.py:215: FutureWarning: `gradient_checkpointing_kwargs` is deprecated and will be removed in v1.2. Use `activation_checkpointing_kwargs` instead.
+  warnings.warn(
+Loaded. Allocated GPU GB 3.510229504
+Resumed saved style
+Resumed saved math
+C:\Users\sundara moorthy\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\transformers\modeling_utils.py:3289: FutureWarning: `gradient_checkpointing_disable` is deprecated and will be removed in v6. Use `activation_checkpointing_disable` instead.
+  warnings.warn(
+GENERATE base 4/24
+GENERATE base 8/24
+GENERATE base 12/24
+GENERATE base 16/24
+GENERATE base 20/24
+GENERATE base 24/24
+EVAL base 8/48
+EVAL base 16/48
+EVAL base 24/48
+EVAL base 32/48
+EVAL base 40/48
+EVAL base 48/48
+GENERATE style 4/24
+GENERATE style 8/24
+GENERATE style 12/24
+GENERATE style 16/24
+GENERATE style 20/24
+GENERATE style 24/24
+EVAL style 8/48
+EVAL style 16/48
+EVAL style 24/48
+EVAL style 32/48
+EVAL style 40/48
+EVAL style 48/48
+GENERATE math 4/24
+GENERATE math 8/24
+GENERATE math 12/24
+GENERATE math 16/24
+GENERATE math 20/24
+GENERATE math 24/24
+EVAL math 8/48
+EVAL math 16/48
+EVAL math 24/48
+EVAL math 32/48
+EVAL math 40/48
+EVAL math 48/48
+GENERATE merged 4/24
+GENERATE merged 8/24
+GENERATE merged 12/24
+GENERATE merged 16/24
+GENERATE merged 20/24
+GENERATE merged 24/24
+EVAL merged 8/48
+EVAL merged 16/48
+EVAL merged 24/48
+EVAL merged 32/48
+EVAL merged 40/48
+EVAL merged 48/48
+Experiment complete

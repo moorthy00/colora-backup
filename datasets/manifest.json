@@ -1,0 +1,92 @@
+{
+  "GSM8K": {
+    "repo": "openai/gsm8k",
+    "revision": "740312add88f781978c0658806c59bc2815b9866",
+    "files": {
+      ".gitattributes": {
+        "sha256": "0209b6c969d1b93c1fc521b6da74b1561d6933e6be7b3a223c3aa9ef6a3f6dbc"
+      },
+      "README.md": {
+        "sha256": "a17e882503578c9e324560630e31017617714ee025c87cf4fea6fd916895f3c1"
+      },
+      "eval.yaml": {
+        "sha256": "a115b103292f0d24a1483de6b5eac826292bd6c66f7f9f8fc31ffbc560260984"
+      },
+      "main/test-00000-of-00001.parquet": {
+        "sha256": "ee7b8da9e381df27b9e3f7758a159ab2bdaa4dbaa910546cbbc47e0cb44e4f59",
+        "rows": 1319,
+        "columns": [
+          "question",
+          "answer"
+        ]
+      },
+      "main/train-00000-of-00001.parquet": {
+        "sha256": "ea82612ea9582142387730c793eb67d3b12849002bc0b7fa6f8efafa7351419d",
+        "rows": 7473,
+        "columns": [
+          "question",
+          "answer"
+        ]
+      },
+      "socratic/test-00000-of-00001.parquet": {
+        "sha256": "477dba7028204b465491b8f346ec774262ccd77147d942a0881e94cc6da7c99e",
+        "rows": 1319,
+        "columns": [
+          "question",
+          "answer"
+        ]
+      },
+      "socratic/train-00000-of-00001.parquet": {
+        "sha256": "54eb5fd2105a9126ac6410541b2e9dbe0199701258957c9af02d9ed675c90378",
+        "rows": 7473,
+        "columns": [
+          "question",
+          "answer"
+        ]
+      }
+    }
+  },
+  "Shakespeare_Dolly": {
+    "repo": "nola-ai/shakespeare-dolly",
+    "revision": "90490da0ea93f9fc330f65e8e3557a52b0325cdb",
+    "files": {
+      ".gitattributes": {
+        "sha256": "e7a120ab07b1bc5b486be249e9fc6c83d59448d0093e1dfebe95d1566d9cafc0"
+      },
+      "README.md": {
+        "sha256": "e3d327360a9ccc7176372bcb1259c969412dc2dbf63bdef341bf9d6dba0c57bb"
+      },
+      "train.csv": {
+        "sha256": "28e0be27e6287052834160ef8c6a45346b3d293f548e930c8554bafe580b2a0f",
+        "rows": 4520,
+        "columns": [
+          "instruction",
+          "output",
+          "style_tag"
+        ]
+      }
+    }
+  },
+  "Alpaca": {
+    "repo": "tatsu-lab/alpaca",
+    "revision": "dce01c9b08f87459cf36a430d809084718273017",
+    "files": {
+      ".gitattributes": {
+        "sha256": "57b92929725b32052dcf2edef63440874fa04b6ea73a2e0af4c66d742ec9e6f2"
+      },
+      "README.md": {
+        "sha256": "dc8a8ca43cce3671167721372bbd8b345b24eba1af5954915161fffed2f21b5c"
+      },
+      "data/train-00000-of-00001-a09b74b3ef9c3b56.parquet": {
+        "sha256": "06391b656a06fd3fb9d213160ef2398796c3b7f3dc75ef1e3ced30d461517073",
+        "rows": 52002,
+        "columns": [
+          "instruction",
+          "input",
+          "output",
+          "text"
+        ]
+      }
+    }
+  }
+}
