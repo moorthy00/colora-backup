@@ -1,5 +1,7 @@
 # LoRA merge audit
 
+![CI](https://github.com/moorthy00/colora-backup/actions/workflows/ci.yml/badge.svg)
+
 The real Gemma-2-2B-IT pilot is documented in [its report](gemma_run/REPORT.md).
 It uses the downloaded GSM8K, Shakespeare-Dolly, and Alpaca data.
 Run `gemma_experiment.py` with the installed Python environment to resume the saved adapters
